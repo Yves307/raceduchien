@@ -1,0 +1,176 @@
+:root {
+  /* Palette IDogs : marron chaud + blanc crème attirant */
+  --brun-fonce: #4A2E1B;
+  --brun: #7A4A24;
+  --brun-moyen: #A9713F;
+  --brun-clair: #D9AE7C;
+  --creme: #FFF8EF;
+  --creme-carte: #FFFDFA;
+  --blanc: #FFFFFF;
+  --or: #D9A544;
+  --or-fonce: #B8823B;
+  --vert-ok: #4E7D4E;
+  --rouge-erreur: #B23A3A;
+  --texte: #3A2415;
+  --texte-doux: #7A6650;
+  --ombre: 0 8px 24px rgba(74, 46, 27, 0.12);
+  --rayon: 16px;
+  --rayon-petit: 10px;
+  --police-titre: 'Fraunces', serif;
+  --police-texte: 'Nunito', sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--creme);
+  color: var(--texte);
+  font-family: var(--police-texte);
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--police-titre);
+  color: var(--brun-fonce);
+  margin: 0 0 0.5em 0;
+  line-height: 1.15;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font-family: var(--police-texte); cursor: pointer; }
+img { max-width: 100%; display: block; }
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.contenu {
+  flex: 1;
+  width: 100%;
+}
+
+.conteneur {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.bouton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  border: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.bouton:hover { transform: translateY(-1px); }
+.bouton:focus-visible { outline: 3px solid var(--or); outline-offset: 2px; }
+
+.bouton-principal {
+  background: linear-gradient(135deg, var(--brun) 0%, var(--brun-fonce) 100%);
+  color: var(--creme);
+  box-shadow: var(--ombre);
+}
+.bouton-secondaire {
+  background: var(--blanc);
+  color: var(--brun-fonce);
+  border: 2px solid var(--brun-clair);
+}
+.bouton-or {
+  background: linear-gradient(135deg, var(--or) 0%, var(--or-fonce) 100%);
+  color: var(--brun-fonce);
+}
+.bouton-danger {
+  background: var(--rouge-erreur);
+  color: var(--blanc);
+}
+.bouton:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+.carte {
+  background: var(--creme-carte);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+  border: 1px solid rgba(169, 113, 63, 0.15);
+}
+
+.champ {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+  text-align: left;
+}
+.champ label { font-weight: 700; font-size: 0.85rem; color: var(--brun-fonce); }
+.champ input, .champ select, .champ textarea {
+  padding: 11px 14px;
+  border-radius: var(--rayon-petit);
+  border: 1.5px solid var(--brun-clair);
+  background: var(--blanc);
+  font-family: var(--police-texte);
+  font-size: 0.95rem;
+  color: var(--texte);
+}
+.champ input:focus, .champ select:focus, .champ textarea:focus {
+  outline: none;
+  border-color: var(--or-fonce);
+}
+
+/* Le "collier-étiquette" : signature visuelle du site, un badge en forme de médaille de chien */
+.etiquette-collier {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--or);
+  color: var(--brun-fonce);
+  font-weight: 800;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 5px 12px 5px 10px;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.message-erreur {
+  background: rgba(178, 58, 58, 0.1);
+  border: 1.5px solid var(--rouge-erreur);
+  color: var(--rouge-erreur);
+  padding: 10px 14px;
+  border-radius: var(--rayon-petit);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.message-succes {
+  background: rgba(78, 125, 78, 0.1);
+  border: 1.5px solid var(--vert-ok);
+  color: var(--vert-ok);
+  padding: 10px 14px;
+  border-radius: var(--rayon-petit);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.titre-section {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 40px auto;
+}
+.titre-section p { color: var(--texte-doux); font-size: 1.05rem; }
+
+.chargement {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--texte-doux);
+  font-weight: 600;
+}
+
+@media print {
+  .navbar, .footer, .no-print { display: none !important; }
+}

@@ -1,0 +1,56 @@
+.commande-page { padding: 48px 0 70px 0; }
+
+.commande-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 32px;
+  align-items: start;
+}
+
+.commande-filtres { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+.commande-filtres select {
+  padding: 10px 14px; border-radius: var(--rayon-petit); border: 1.5px solid var(--brun-clair);
+  background: var(--blanc); font-family: var(--police-texte); font-weight: 700; color: var(--brun-fonce);
+}
+.commande-filtre-recherche {
+  display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--texte-doux);
+}
+.commande-filtre-recherche button { background: none; border: none; color: var(--rouge-erreur); font-weight: 700; }
+
+.commande-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 20px; }
+.commande-carte { overflow: hidden; }
+.commande-image-zone { position: relative; height: 170px; background: var(--brun-clair); }
+.commande-image-zone img { width: 100%; height: 100%; object-fit: cover; }
+.commande-rupture {
+  position: absolute; inset: 0; background: rgba(58,36,21,0.6); color: var(--creme);
+  display: flex; align-items: center; justify-content: center; font-weight: 800; letter-spacing: 0.05em;
+}
+.commande-infos { padding: 14px 16px 18px 16px; }
+.commande-infos h3 { margin: 2px 0 6px 0; font-size: 1.05rem; }
+.commande-prix { font-weight: 800; color: var(--brun-fonce); margin: 0 0 12px 0; }
+.commande-infos .bouton { width: 100%; justify-content: center; }
+
+.commande-panier {
+  position: sticky;
+  top: 130px;
+  padding: 22px;
+}
+.commande-panier h3 { margin-bottom: 14px; }
+.commande-panier-vide { color: var(--texte-doux); font-size: 0.9rem; }
+.commande-panier-liste { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.commande-panier-liste li { border-bottom: 1px dashed var(--brun-clair); padding-bottom: 12px; }
+.commande-panier-liste li > div:first-child { display: flex; justify-content: space-between; font-size: 0.9rem; margin-bottom: 6px; }
+.commande-panier-qte { display: flex; align-items: center; gap: 8px; }
+.commande-panier-qte button {
+  width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--brun-clair); background: var(--creme); font-weight: 800;
+}
+.commande-retirer { margin-left: auto; background: none !important; border: none !important; width: auto !important; color: var(--rouge-erreur); font-size: 0.78rem; font-weight: 700; }
+
+.commande-panier-total { display: flex; justify-content: space-between; font-size: 1.05rem; margin: 16px 0; padding-top: 10px; border-top: 2px solid var(--brun-clair); }
+.commande-bouton-valider { width: 100%; justify-content: center; }
+.commande-note { font-size: 0.78rem; color: var(--texte-doux); text-align: center; margin-top: 10px; }
+
+@media (max-width: 900px) {
+  .commande-layout { grid-template-columns: 1fr; }
+  .commande-panier { position: static; }
+}

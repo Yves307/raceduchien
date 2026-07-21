@@ -1,0 +1,9 @@
+.apropos-page { padding: 48px 0 70px 0; }
+.apropos-grille { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.apropos-bloc { padding: 28px; }
+.apropos-bloc h3 { color: var(--or-fonce); }
+.apropos-bloc p { color: var(--texte-doux); line-height: 1.65; }
+
+@media (max-width: 800px) {
+  .apropos-grille { grid-template-columns: 1fr; }
+}

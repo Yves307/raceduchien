@@ -1,0 +1,27 @@
+.accueil-hero {
+  background:
+    linear-gradient(135deg, rgba(74,46,27,0.88) 0%, rgba(122,74,36,0.78) 100%),
+    repeating-linear-gradient(120deg, #C68B59 0px, #C68B59 2px, transparent 2px, transparent 40px);
+  padding: 90px 0 100px 0;
+  color: var(--creme);
+}
+.accueil-hero-contenu { max-width: 620px; }
+.accueil-hero h1 { color: var(--creme); font-size: 2.6rem; margin: 16px 0; }
+.accueil-hero p { font-size: 1.1rem; color: rgba(255,248,239,0.85); margin-bottom: 28px; }
+.accueil-hero-boutons { display: flex; gap: 14px; flex-wrap: wrap; }
+
+.accueil-avantages {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: -50px;
+  position: relative;
+}
+.accueil-avantage { padding: 26px; }
+.accueil-avantage h3 { color: var(--or-fonce); font-size: 1.1rem; }
+.accueil-avantage p { color: var(--texte-doux); font-size: 0.92rem; line-height: 1.55; }
+
+@media (max-width: 800px) {
+  .accueil-hero h1 { font-size: 2rem; }
+  .accueil-avantages { grid-template-columns: 1fr; margin-top: 24px; }
+}

@@ -1,0 +1,12 @@
+.auth-page {
+  min-height: calc(100vh - 260px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+}
+.auth-carte { width: 100%; max-width: 420px; padding: 36px; text-align: center; }
+.auth-carte h2 { margin: 10px 0 20px 0; }
+.auth-carte form { text-align: left; }
+.auth-lien { margin-top: 18px; font-size: 0.9rem; color: var(--texte-doux); }
+.auth-lien a { color: var(--or-fonce); font-weight: 700; }

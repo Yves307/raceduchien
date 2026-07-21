@@ -1,0 +1,35 @@
+.dashboard-page { padding: 48px 0 70px 0; }
+
+.dashboard-barre-admin {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.dashboard-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.dashboard-carte { overflow: hidden; display: flex; flex-direction: column; }
+
+.dashboard-image-zone { position: relative; height: 210px; background: var(--brun-clair); }
+.dashboard-image-zone img { width: 100%; height: 100%; object-fit: cover; }
+.dashboard-image-vide {
+  height: 100%; display: flex; align-items: center; justify-content: center;
+  color: var(--brun-fonce); font-weight: 700; background: repeating-linear-gradient(45deg, var(--brun-clair), var(--brun-clair) 10px, var(--creme) 10px, var(--creme) 20px);
+}
+.dashboard-race-tag {
+  position: absolute; bottom: 10px; left: 10px;
+  background: var(--brun-fonce); color: var(--creme);
+  font-size: 0.72rem; font-weight: 700; padding: 4px 12px; border-radius: 999px;
+}
+
+.dashboard-infos { padding: 18px 20px 20px 20px; flex: 1; display: flex; flex-direction: column; }
+.dashboard-carac { list-style: none; padding: 0; margin: 10px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; font-size: 0.85rem; color: var(--texte-doux); }
+.dashboard-carac strong { color: var(--brun-fonce); }
+.dashboard-description { font-size: 0.85rem; color: var(--texte-doux); margin-top: 6px; }
+
+.dashboard-actions-admin { display: flex; gap: 8px; margin-top: auto; padding-top: 14px; }
+.dashboard-actions-admin .bouton { flex: 1; justify-content: center; padding: 9px 12px; font-size: 0.8rem; }

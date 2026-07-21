@@ -1,0 +1,6 @@
+node_modules/
+.env
+uploads/chiens/*
+uploads/races/*
+!uploads/chiens/.gitkeep
+!uploads/races/.gitkeep
